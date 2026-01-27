@@ -14,6 +14,7 @@ A hands-on exercise on an existing codebase. Fork this repository, run the tests
 6. You **must** run tests locally using the Maven Wrapper before submitting.
 7. You **must** make at most **2 commits** in total on your branch.
 8. You **must** fill in the **Candidate Notes** section below before submitting.
+9. You **must** take a screenshot of all tests passing and submit it together with your fork link.
 
 ---
 
@@ -31,6 +32,7 @@ This exercise is test-driven. Run the test suite in `backend-java`, make **all t
 - More than 2 commits
 - Refactoring or reformatting unrelated to making tests pass
 - Missing Candidate Notes
+- Missing screenshot of passing tests
 
 ---
 
@@ -47,10 +49,14 @@ cd backend-java
 - **Windows (PowerShell or CMD):** `.\mvnw.cmd test`
 - **macOS / Linux:** `./mvnw test`
 
+From an IDE: run the JUnit test class `QuestionControllerTest` or the Maven goal `test`. All tests must pass before you submit.
+
 **API (optional)**
 
 - **Windows:** `.\mvnw.cmd spring-boot:run`
 - **macOS / Linux:** `./mvnw spring-boot:run`
+
+Or from an IDE: run the main class `ExerciseApplication`. The API is at http://localhost:8080. See `backend-java/README.md` for endpoints.
 
 Maven install is **not** required; the project uses the Maven Wrapper in `backend-java`.
 
@@ -64,9 +70,46 @@ Maven install is **not** required; the project uses the Maven Wrapper in `backen
 
 ---
 
+## Setup
+
+### 1. Fork and clone
+
+1. **Fork** this repository to your own GitHub account (use the "Fork" button on GitHub).
+2. **Clone** your fork locally:
+   ```bash
+   git clone https://github.com/YOUR-USERNAME/engineering-evaluation-exercise.git
+   cd engineering-evaluation-exercise
+   ```
+3. **Create your branch:**
+   ```bash
+   git checkout -b candidate/your-name
+   ```
+   Use your actual name, e.g. `candidate/jane-doe`.
+
+### 2. Import the project
+
+**IntelliJ IDEA**
+
+- **File → Open** and select the **`backend-java`** folder (the Maven/Spring Boot module).
+- **Open as Project** and wait for Maven to import.
+- **File → Project Structure → Project** → set **Project SDK** to 17.
+
+**Eclipse**
+
+- **File → Import → Maven → Existing Maven Projects**, root directory **`backend-java`**.
+- Project **Properties → Java Build Path** and **Java Compiler** → compliance 17.
+
+**VS Code**
+
+- **File → Open Folder** and select **`backend-java`**.
+- Install **Extension Pack for Java** and **Spring Boot Extension Pack** if you use them.
+- **Java: Configure Java Runtime** → JDK 17.
+
+---
+
 ## Submission
 
-Submit the link to your fork and branch (e.g. `https://github.com/your-username/engineering-evaluation-exercise/tree/candidate/your-name`). Setup details (fork, clone, import, run) are in [CANDIDATE_SETUP.md](CANDIDATE_SETUP.md).
+Submit the link to your fork and branch (e.g. `https://github.com/your-username/engineering-evaluation-exercise/tree/candidate/your-name`) and a **screenshot of all tests passing**. When ready, push to your fork: `git add .` / `git commit -m "Your message"` / `git push -u origin candidate/your-name`. Fill in the **Candidate Notes** section below before submitting.
 
 ---
 
