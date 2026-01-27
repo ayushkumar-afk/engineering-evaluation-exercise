@@ -18,21 +18,11 @@ A hands-on exercise on an existing codebase. Fork this repository, run the tests
 
 ---
 
-## Tasks
+## What You Need
 
-This exercise is test-driven. Run the test suite in `backend-java`, make **all tests pass** with minimal changes, and document your work in Candidate Notes. Do not refactor or reformat unrelated code.
-
----
-
-## Auto-Reject Conditions
-
-- Opened a PR to the upstream NextJenLabs repo
-- Submitted zip files or code snippets instead of a fork link
-- Branch name not exactly `candidate/<your-name>`
-- More than 2 commits
-- Refactoring or reformatting unrelated to making tests pass
-- Missing Candidate Notes
-- Missing screenshot of passing tests
+- **Java 17**
+- **Git**
+- Maven is **not** required; the Maven Wrapper is provided in `backend-java`.
 
 ---
 
@@ -46,7 +36,7 @@ cd backend-java
 
 **Tests**
 
-- **Windows (PowerShell or CMD):** `.\mvnw.cmd test`
+- **Windows (PowerShell or CMD):** Use `.\mvnw.cmd test` (do not use `mvn test`).
 - **macOS / Linux:** `./mvnw test`
 
 From an IDE: run the JUnit test class `QuestionControllerTest` or the Maven goal `test`. All tests must pass before you submit.
@@ -62,11 +52,39 @@ Maven install is **not** required; the project uses the Maven Wrapper in `backen
 
 ---
 
-## What You Need
+## Tasks
 
-- **Java 17**
-- **Git**
-- Maven is **not** required; the Maven Wrapper is provided in `backend-java`.
+This exercise is test-driven. Run the test suite in `backend-java`, make **all tests pass** with minimal changes, and document your work in Candidate Notes. Do not refactor or reformat unrelated code.
+
+---
+
+## Submission
+
+Submit the link to your fork and branch (e.g. `https://github.com/your-username/engineering-evaluation-exercise/tree/candidate/your-name`) and a **screenshot of all tests passing**. When ready, push to your fork: `git add .` / `git commit -m "Your message"` / `git push -u origin candidate/your-name`. Fill in the **Candidate Notes** section below before submitting.
+
+---
+
+## Auto-Reject Conditions
+
+- Opened a PR to the upstream NextJenLabs repo
+- Submitted zip files or code snippets instead of a fork link
+- Branch name not exactly `candidate/<your-name>`
+- More than 2 commits
+- Refactoring or reformatting unrelated to making tests pass
+- Missing Candidate Notes
+- Missing screenshot of passing tests
+
+---
+
+## Candidate Notes (please fill in before submitting)
+
+| Item | Your notes |
+|------|------------|
+| **Time spent** | |
+| **What I changed** | |
+| **What I deliberately did NOT change** | |
+| **How I tested** | |
+| **AI usage** | Tool(s) used and what you used them for (or "None") |
 
 ---
 
@@ -104,21 +122,3 @@ Maven install is **not** required; the project uses the Maven Wrapper in `backen
 - **File → Open Folder** and select **`backend-java`**.
 - Install **Extension Pack for Java** and **Spring Boot Extension Pack** if you use them.
 - **Java: Configure Java Runtime** → JDK 17.
-
----
-
-## Submission
-
-Submit the link to your fork and branch (e.g. `https://github.com/your-username/engineering-evaluation-exercise/tree/candidate/your-name`) and a **screenshot of all tests passing**. When ready, push to your fork: `git add .` / `git commit -m "Your message"` / `git push -u origin candidate/your-name`. Fill in the **Candidate Notes** section below before submitting.
-
----
-
-## Candidate Notes (please fill in before submitting)
-
-| Item | Your notes |
-|------|------------|
-| **Time spent** | |
-| **What I changed** | |
-| **What I deliberately did NOT change** | |
-| **How I tested** | |
-| **AI usage** | Tool(s) used and what you used them for (or "None") |

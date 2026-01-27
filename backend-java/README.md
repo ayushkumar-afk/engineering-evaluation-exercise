@@ -4,9 +4,16 @@ Spring Boot 3.x, Java 17, Maven. In-memory storage only.
 
 ## Build and run
 
+**Windows (PowerShell or CMD):**
 ```bash
-mvn test
-mvn spring-boot:run
+.\mvnw.cmd test
+.\mvnw.cmd spring-boot:run
+```
+
+**macOS / Linux:**
+```bash
+./mvnw test
+./mvnw spring-boot:run
 ```
 
 ## API
