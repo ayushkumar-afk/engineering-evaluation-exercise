@@ -12,5 +12,6 @@ target/
 .DS_Store
 Thumbs.db
 
-# Markdown
+# Markdown – ignore all except README.md
 *.md
+!**/README.md
