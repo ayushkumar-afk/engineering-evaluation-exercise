@@ -47,7 +47,7 @@ public class QuestionService {
                     .collect(Collectors.toList());
         }
         return questions.values().stream()
-                .filter(q -> q.getCity().equals(city))
+                .filter(q -> q.getCity().equalsIgnoreCase(city))
                 .map(this::toResponse)
                 .collect(Collectors.toList());
     }
@@ -64,7 +64,10 @@ public class QuestionService {
         if (!questions.containsKey(questionId)) {
             throw new NotFoundException("Question not found");
         }
-        String t = text != null ? text : "";
+        String t = text != null ? text.trim() : "";
+        if (t.isEmpty()) {
+            throw new ValidationException("text must be non-empty");
+        }
         long id = nextResponseId.getAndIncrement();
         Instant now = Instant.now();
         Response r = new Response(id, questionId, t, now);

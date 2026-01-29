@@ -80,11 +80,11 @@ Submit the link to your fork and branch (e.g. `https://github.com/your-username/
 
 | Item | Your notes |
 |------|------------|
-| **Time spent** | |
-| **What I changed** | |
-| **What I deliberately did NOT change** | |
-| **How I tested** | |
-| **AI usage** | Tool(s) used and what you used them for (or "None") |
+| **Time spent** | 10 minutes |
+| **What I changed** | Fixed case-insensitive city filtering in `getQuestionsByCity` and added response text validation in `createResponse` in `QuestionService.java`. |
+| **What I deliberately did NOT change** | Did not perform any refactoring or reformatting of unrelated code as per the minimal change requirement. |
+| **How I tested** | Ran the test suite using `./mvnw test`. |
+| **AI usage** | Antigravity for identifying test failures and implementing minimal fixes. |
 
 ---
 
